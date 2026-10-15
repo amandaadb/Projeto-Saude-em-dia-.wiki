@@ -42,7 +42,3 @@ O **MedControl** é um aplicativo que ajuda a organizar medicamentos, horários 
 | :--- | :--- |
 | [Licença](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/LICENSE) | Termos de uso, cópia e distribuição |
 | [Licenciados](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/LICENSED.md) | Titulares dos direitos do projeto |
-
-> O MedControl é uma ferramenta de organização e **não substitui orientação médica**. Consulte sempre um profissional de saúde sobre seu tratamento.
-
-© 2026 MedControl. Todos os direitos reservados.
