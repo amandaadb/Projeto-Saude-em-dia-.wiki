@@ -6,6 +6,7 @@
 - [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md)
 - [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md)
 - [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md)
+- [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md)
 
 **Design**
 - [UI/UX](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/UI-UX.md)
