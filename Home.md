@@ -11,6 +11,7 @@ O **MedControl** é um aplicativo que ajuda a organizar medicamentos, horários 
 | [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md) | Apresentação geral, equipe, telas e roadmap |
 | [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md) | Problema, solução, escopo do MVP e requisitos |
 | [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md) | Arquitetura, fluxogramas e diagramas UML |
+| [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md) | Telas do protótipo e fluxo de navegação |
 
 ## Design e Interface
 
