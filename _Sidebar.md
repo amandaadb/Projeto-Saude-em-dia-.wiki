@@ -17,8 +17,13 @@
 - [Contribuindo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/CONTRIBUTING.md)
 - [Código de Conduta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/CODE_OF_CONDUCT.md)
 - [Changelog](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/CHANGELOG.md)
+- [Arquivos Ignorados](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/IGNORE.md)
 
 **Ajuda**
 - [Suporte](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/SUPPORT.md)
 - [Segurança](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/SECURITY.md)
+- [Privacidade](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/privacidade.md)
+
+**Licença**
 - [Licença](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/LICENSE)
+- [Licenciados](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/LICENSED.md)
