@@ -11,13 +11,13 @@ O **MedControl** é um aplicativo que ajuda a organizar medicamentos, horários 
 | [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md) | Apresentação geral, equipe, telas e roadmap |
 | [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md) | Problema, solução, escopo do MVP e requisitos |
 | [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md) | Arquitetura, fluxogramas e diagramas UML |
-| [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md) | Telas do protótipo e fluxo de navegação |
+| [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md) | Telas do protótipo, situação de cada tela e fluxo de navegação |
 
 ## Design e Interface
 
 | Documento | Descrição |
 | :--- | :--- |
-| [UI/UX](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/UI-UX.md) | Logo, protótipo, paleta de cores e tipografia |
+| [UI/UX](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/UI-UX.md) | Logo, paleta de cores e tipografia |
 | [Componentes](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/COMPONENTS.md) | Catálogo de componentes reutilizáveis |
 | [Acessibilidade](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/ACCESSIBILITY.md) | Compromissos, limitações e como relatar barreiras |
 
@@ -30,12 +30,13 @@ O **MedControl** é um aplicativo que ajuda a organizar medicamentos, horários 
 | [Changelog](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/CHANGELOG.md) | Registro de alterações do projeto |
 | [Arquivos Ignorados](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/IGNORE.md) | O que não deve ser versionado no Git |
 
-## Ajuda e Segurança
+## Ajuda, Segurança e Privacidade
 
 | Documento | Descrição |
 | :--- | :--- |
 | [Suporte](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/SUPPORT.md) | Onde tirar dúvidas e relatar bugs |
 | [Segurança](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/SECURITY.md) | Como relatar uma vulnerabilidade |
+| [Privacidade](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/privacidade.md) | Como os dados pessoais e de saúde são tratados (LGPD) |
 
 ## Licença
 
