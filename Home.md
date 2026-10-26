@@ -8,10 +8,17 @@ O **MedControl** é um aplicativo que ajuda a organizar medicamentos, horários 
 
 | Documento | Descrição |
 | :--- | :--- |
-| [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md) | Apresentação geral, equipe, telas e roadmap |
-| [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md) | Problema, solução, escopo do MVP e requisitos |
-| [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md) | Arquitetura, fluxogramas e diagramas UML |
-| [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md) | Telas do protótipo, situação de cada tela e fluxo de navegação |
+| [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md) | Apresentação geral, situação do projeto, equipe e roadmap |
+| [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md) | Problema, solução, escopo do MVP, requisitos e situação das funcionalidades |
+| [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md) | Arquitetura, fluxogramas e modelo de dados |
+| [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md) | Telas do protótipo e correspondência com o app |
+
+## Desenvolvimento
+
+| Documento | Descrição |
+| :--- | :--- |
+| [Front-end](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/frontend/README.md) | Como rodar o app, estrutura e pendências de integração |
+| [Back-end](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/backend/README.md) | Como rodar a API, variáveis, endpoints e banco |
 
 ## Design e Interface
 
