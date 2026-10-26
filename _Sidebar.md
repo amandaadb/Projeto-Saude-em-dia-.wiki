@@ -8,6 +8,10 @@
 - [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md)
 - [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md)
 
+**Desenvolvimento**
+- [Front-end](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/frontend/README.md)
+- [Back-end](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/backend/README.md)
+
 **Design**
 - [UI/UX](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/UI-UX.md)
 - [Componentes](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/COMPONENTS.md)
