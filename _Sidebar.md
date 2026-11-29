@@ -1,12 +1,15 @@
 **MedControl**
 
 - [Início](Home)
+- [Repositório](https://github.com/amandaadb/Projeto-Saude-em-dia-)
 
 **Projeto**
 - [Leia-me](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md)
+- [Roadmap](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/README.md#melhorias-futuras-roadmap)
 - [Proposta](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/proposta.md)
 - [Diagramas](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/diagramas.md)
 - [Protótipo](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/prototipo.md)
+- [Projeto de extensão (PDF)](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/docs/Documenta%C3%A7%C3%A3o%20de%20Projeto%20de%20Extens%C3%A3o%20-%20Saude-Em-Dia-MedControl.docx.pdf)
 
 **Desenvolvimento**
 - [Front-end](https://github.com/amandaadb/Projeto-Saude-em-dia-/blob/main/frontend/README.md)
